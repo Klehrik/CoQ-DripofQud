@@ -1,3 +1,6 @@
+## 1.1.1
+- Updated icon
+
 ## 1.1.0
 - Added Styling Kit, allowing you to restyle an item to use another item's texture
 - Orange and dark orange now appear as possible dye colors

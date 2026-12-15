@@ -51,10 +51,10 @@
     <object Name="DoQ_Toque" Inherits="BaseHat">
         <part Name="Armor" AV="0" DV="0" WornOn="Head" />
         <part Name="Render" DisplayName="toque" Tile="Klehrik_DripofQud/Toque.png" ColorString="&amp;Y" RenderString="]" />
-        <part Name="Commerce" Value="20" />
+        <part Name="Commerce" Value="18" />
         <part Name="Description" Short="A mass of puffy whiteness makes up the brim; its tall stature prominently marks a chef." />
         <part Name="Physics" Weight="1" Organic="true" Category="Clothes" />
-        <part Name="DoQ_TastyBonus" Value="18" />
+        <part Name="DoQ_TastyBonus" Value="20" />
         <tag Name="Tier" Value="2" />
         <tag Name="DynamicObjectsTable:Headwear" />
     </object>

@@ -2,8 +2,8 @@
     "id": "Klehrik_DripofQud",
     "title": "Drip of Qud",
     "description": "Adds item recoloring and transmog, along with 16 articles of clothing/equipment.",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "author": "Klehrik",
-    "tags": "Stable",
+    "tags": "Stable, Beta, Armor, Item, Sprite",
     "PreviewImage": "preview.png"
 }

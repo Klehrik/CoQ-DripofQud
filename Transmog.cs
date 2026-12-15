@@ -77,7 +77,6 @@ namespace XRL.World.Parts
             gameObject.AddPart<DoQ_TransmogMark>();
 
             gameObject2.Destroy();
-            // ParentObject.Destroy();
             return true;
         }
     }
